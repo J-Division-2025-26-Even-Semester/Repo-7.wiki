@@ -1,4 +1,4 @@
-Great. Then let us recalculate using:
+
 Nylon rod length = 1 foot = 0.3048 m
 Diameter = 25 mm
 Number of rods = 8
